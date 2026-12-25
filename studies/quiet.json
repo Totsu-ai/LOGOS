@@ -1,0 +1,112 @@
+{
+  "version": "logos-field-1.0",
+  "fingerprint": "3F7A6C4E",
+  "name": "静けさから輪郭が現れる断面",
+  "date": "2026-12-08T22:44:14.779Z",
+  "worlds": [
+    {
+      "preset": "Custom",
+      "logos": {
+        "angle": 125,
+        "offset": 0.78,
+        "threshold": 0.94,
+        "step": 1.23,
+        "scale": 0.96,
+        "frequency": 0.87,
+        "bias": 0.35,
+        "phase": 2.64,
+        "temporal": -0.6,
+        "rate": 0.3
+      },
+      "display": {
+        "hue": 0,
+        "saturation": 0,
+        "brightness": 1,
+        "contrast": 1,
+        "glow": 1,
+        "contour": 1,
+        "zoom": 1
+      },
+      "time": 0,
+      "playing": false
+    },
+    {
+      "preset": "Custom",
+      "logos": {
+        "angle": 125,
+        "offset": 0.78,
+        "threshold": 0.91,
+        "step": 1.23,
+        "scale": 0.96,
+        "frequency": 0.87,
+        "bias": 0.35,
+        "phase": 2.64,
+        "temporal": -0.6,
+        "rate": 0.3
+      },
+      "display": {
+        "hue": 0,
+        "saturation": 0,
+        "brightness": 1,
+        "contrast": 1,
+        "glow": 1,
+        "contour": 1,
+        "zoom": 1
+      },
+      "time": 0,
+      "playing": false
+    },
+    {
+      "preset": "Custom",
+      "logos": {
+        "angle": 125,
+        "offset": 0.78,
+        "threshold": 0.88,
+        "step": 1.23,
+        "scale": 0.96,
+        "frequency": 0.87,
+        "bias": 0.35,
+        "phase": 2.64,
+        "temporal": -0.6,
+        "rate": 0.3
+      },
+      "display": {
+        "hue": 0,
+        "saturation": 0,
+        "brightness": 1,
+        "contrast": 1,
+        "glow": 1,
+        "contour": 1,
+        "zoom": 1
+      },
+      "time": 0,
+      "playing": false
+    },
+    {
+      "preset": "Custom",
+      "logos": {
+        "angle": 125,
+        "offset": 0.78,
+        "threshold": 0.84,
+        "step": 1.23,
+        "scale": 0.96,
+        "frequency": 0.87,
+        "bias": 0.35,
+        "phase": 2.64,
+        "temporal": -0.6,
+        "rate": 0.3
+      },
+      "display": {
+        "hue": 0,
+        "saturation": 0,
+        "brightness": 1,
+        "contrast": 1,
+        "glow": 1,
+        "contour": 1,
+        "zoom": 1
+      },
+      "time": 0,
+      "playing": false
+    }
+  ]
+}

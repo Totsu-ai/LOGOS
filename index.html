@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0c1012" />
+    <title>LOGOS — 全より顕れる世界</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23101617'/%3E%3Cg stroke='%239cd8c3' fill='none'%3E%3Ccircle cx='20' cy='20' r='15'/%3E%3Cellipse cx='20' cy='20' ry='15' rx='6' transform='rotate(-40 20 20)'/%3E%3Cellipse cx='20' cy='20' ry='15' rx='6' transform='rotate(40 20 20)'/%3E%3C/g%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <span id="mark"></span>
+        <div>
+          <h1>LOGOS</h1>
+          <div class="subtitle">The Totality and the Emergence of Worlds</div>
+        </div>
+      </div>
+      <nav aria-label="動作モード">
+        <button data-mode="single" class="active">
+          <i data-i="single"></i>単一世界</button
+        ><button data-mode="compare"><i data-i="compare"></i>比較顕現</button
+        ><button data-mode="auto"><i data-i="explore"></i>自動探索</button>
+      </nav>
+      <div class="head-actions">
+        <button
+          class="bare"
+          data-action="intro"
+          title="作品について"
+          aria-label="作品について"
+        >
+          <i data-i="book"></i></button
+        ><button
+          data-action="fullscreen"
+          class="bare head-full"
+          title="全画面表示 (F)"
+          aria-label="全画面表示"
+        >
+          <i data-i="full"></i></button
+        ><button data-action="immersive" class="subtle">
+          <i data-i="immersive"></i><span>没入鑑賞</span>
+        </button>
+      </div>
+    </header>
+    <main>
+      <div class="room-heading">
+        <div class="room-title">
+          <span class="dot"></span>
+          <h2>観測室</h2>
+          <span class="room-en">Observation Chamber</span>
+        </div>
+        <div class="invariant" title="全：不変">
+          <i data-i="layers"></i>TOTALITY <b>UNCHANGED</b>
+        </div>
+      </div>
+      <div id="layout">
+        <aside class="panel left-panel">
+          <div class="panel-title">
+            <i data-i="settings"></i>
+            <div>
+              <h3>ロゴス設定</h3>
+              <small>Logos Parameters</small>
+            </div>
+            <button
+              data-action="left"
+              class="bare push"
+              title="左パネルを閉じる"
+              aria-label="左パネルを閉じる"
+            >
+              <i data-i="left"></i>
+            </button>
+          </div>
+          <div class="param-body">
+            <div id="primary"></div>
+            <details id="more">
+              <summary>詳細パラメーター<i data-i="down"></i></summary>
+              <div id="advanced"></div>
+            </details>
+          </div>
+          <div class="group open-group">
+            <button class="group-title" data-dialog="time">
+              <i data-i="clock"></i
+              ><span>世界内時間<small>World Time</small></span
+              ><i data-i="right"></i>
+            </button>
+            <div class="rate-row">
+              <span>時間速度</span>
+              <div class="stepper">
+                <button data-action="slower" aria-label="時間速度を下げる">
+                  −</button
+                ><output id="rate"></output
+                ><button data-action="faster" aria-label="時間速度を上げる">
+                  ＋
+                </button>
+              </div>
+            </div>
+          </div>
+          <button class="group-title grouped" data-dialog="explore">
+            <i data-i="explore"></i
+            ><span>自動探索設定<small>Exploration</small></span
+            ><i data-i="right"></i>
+          </button>
+        </aside>
+        <section class="observatory" aria-label="世界の観測">
+          <div id="stage">
+            <div id="worlds"></div>
+            <button
+              class="restore left-restore"
+              data-action="left"
+              aria-label="左パネルを開く"
+            >
+              <i data-i="settings"></i></button
+            ><button
+              class="restore right-restore"
+              data-action="right"
+              aria-label="右パネルを開く"
+            >
+              <i data-i="grid"></i>
+            </button>
+            <div id="fatal" hidden></div>
+          </div>
+          <div class="transport">
+            <button
+              class="play"
+              data-action="play"
+              id="play"
+              aria-label="世界内時間を一時停止"
+            ></button
+            ><button
+              data-action="zero"
+              class="bare zero"
+              title="初期時刻へ"
+              aria-label="初期時刻へ"
+            >
+              <i data-i="back"></i>
+            </button>
+            <div class="transport-time">
+              <small>WORLD TIME</small
+              ><button id="time" data-dialog="time" title="時刻を指定"></button>
+            </div>
+            <div class="scrub-wrap">
+              <input
+                id="scrub"
+                type="range"
+                min="0"
+                max="120"
+                step=".01"
+                value="0"
+                aria-label="世界内時刻"
+              />
+              <div class="ticks"></div>
+            </div>
+            <button
+              class="bare"
+              data-action="fullscreen"
+              title="全画面表示 (F)"
+              aria-label="全画面表示"
+            >
+              <i data-i="full"></i>
+            </button>
+          </div>
+        </section>
+        <aside class="panel right-panel">
+          <div class="panel-title">
+            <i data-i="grid"></i>
+            <div>
+              <h3>プリセット</h3>
+              <small>World Presets</small>
+            </div>
+            <button
+              class="bare push"
+              data-action="right"
+              title="右パネルを閉じる"
+              aria-label="右パネルを閉じる"
+            >
+              <i data-i="right"></i>
+            </button>
+          </div>
+          <div id="presets"></div>
+          <button class="group-title grouped" data-dialog="display">
+            <i data-i="eye"></i
+            ><span>観測・表示設定<small>Display Settings</small></span
+            ><i data-i="right"></i>
+          </button>
+          <button class="group-title grouped" data-dialog="records">
+            <i data-i="save"></i
+            ><span>保存済みロゴス<small>Saved Logos</small></span
+            ><i data-i="right"></i>
+          </button>
+          <div class="save-wrap">
+            <button class="save-btn" data-dialog="save">
+              <i data-i="plus"></i>ロゴスを記録
+            </button>
+          </div>
+        </aside>
+      </div>
+      <div class="below">
+        <div id="poem" class="poem">
+          <i data-i="book"></i><span id="poem-line">初めにロゴスありき。</span
+          ><button
+            data-action="intro"
+            title="序文を読む"
+            aria-label="序文を読む"
+          >
+            <i data-i="right"></i></button
+          ><button
+            class="skip"
+            data-action="skip"
+            title="導入をスキップ"
+            aria-label="導入をスキップ"
+          >
+            <i data-i="cross"></i>
+          </button>
+        </div>
+        <div class="view-tools">
+          <button class="history-trigger" data-dialog="history">
+            <i data-i="clock"></i>探索履歴</button
+          ><button class="panels-toggle" data-action="panels">
+            <i data-i="panel"></i>パネル表示 <kbd>H</kbd>
+          </button>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div class="footer-states">
+        <span title="ロゴスの状態"
+          ><b class="dot"></b>LOGOS
+          <strong id="logos-state">FIXED</strong></span
+        ><span
+          ><b class="dot"></b>WORLD
+          <strong id="world-state">OBSERVING</strong></span
+        >
+      </div>
+      <div class="footer-right">
+        <button data-dialog="quality" id="quality-link">
+          <i data-i="monitor"></i><span id="fps-label">30 FPS</span></button
+        ><span class="engine">WebGL 2.0</span
+        ><button
+          data-dialog="shortcuts"
+          aria-label="キーボード操作"
+          title="キーボード操作"
+        >
+          <i data-i="keyboard"></i>
+        </button>
+      </div>
+    </footer>
+    <button id="leave" class="subtle" data-action="leave">
+      <i data-i="full"></i>没入鑑賞を終了 <kbd>Esc</kbd>
+    </button>
+    <dialog id="modal">
+      <div class="modal-head">
+        <div>
+          <small id="modal-en"></small>
+          <h2 id="modal-title"></h2>
+        </div>
+        <button class="bare" data-action="close" aria-label="閉じる">
+          <i data-i="cross"></i>
+        </button>
+      </div>
+      <div id="modal-body"></div>
+    </dialog>
+    <div id="toast" role="status"></div>
+    <script type="module" src="src/app.js"></script>
+  </body>
+</html>
